@@ -1,2 +1,1 @@
-# Shell, permissions
-- `0-iam_betty`: switches the current user to betty
+Shell permissions tasks
